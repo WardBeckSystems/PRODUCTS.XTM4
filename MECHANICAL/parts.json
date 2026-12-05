@@ -1,0 +1,133 @@
+{
+ "source": "WBS-CUSTOM / Metal Shop catalogue",
+ "parts": [
+  {
+   "part": "XTM4-M1",
+   "name": "XTM4 Front Panel",
+   "catalogue": "XTM4 FRONT PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / FRONT",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M10",
+   "name": "XTM4 Jack Strip Dress Panel",
+   "catalogue": "XTM4 JACK STRIP DRESS PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M11",
+   "name": "XTM4 Bantam Jack Spacer Strip",
+   "catalogue": "XTM4 Bantam Jack Spacer Strip",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M12",
+   "name": "XTM4 Bantam Jack Dress Strip",
+   "catalogue": "XTM4 Bantam Jack Dress Strip",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M14-2",
+   "name": "XTM4 1.698 Nylon Spacer/Demux",
+   "catalogue": "XTM4 1.698 NYLON SPACER/DEMUX",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M15-1",
+   "name": "Sifam Meter Escutcheon",
+   "catalogue": "SIFAM METER ESCUTCHEON",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M15-2",
+   "name": "Sifam Meter Spacer",
+   "catalogue": "SIFAM METER SPACER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M2",
+   "name": "XTM4 Rear Panel",
+   "catalogue": "XTM4 REAR PANEL",
+   "rohs": true,
+   "shop": "Metal Shop / REAR",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M3",
+   "name": "XTM4 Side Panel",
+   "catalogue": "XTM4 SIDE PANEL",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M4",
+   "name": "XTM4 2RU Rack Wing",
+   "catalogue": "XTM4 2RU RACK WING",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M5",
+   "name": "XTM4 Meter Mounting Bracket",
+   "catalogue": "XTM4 METER MOUNTING BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M5-1",
+   "name": "XTM4 Meter Mounting Bracket",
+   "catalogue": "XTM4 METER MOUNTING BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M6",
+   "name": "XTM4 Top PCB Bracket",
+   "catalogue": "XTM4 TOP PCB BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M7",
+   "name": "XTM4 Bottom PCB Bracket",
+   "catalogue": "XTM4 BOTTOM PCB BRACKET",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M8",
+   "name": "XTM4 Chroma Filter",
+   "catalogue": "XTM4 CHROMA FILTER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  },
+  {
+   "part": "XTM4-M9",
+   "name": "XTM4 Jack Strip Spacer",
+   "catalogue": "XTM4 JACK STRIP SPACER",
+   "rohs": true,
+   "shop": "Metal Shop",
+   "product": "XTM4"
+  }
+ ]
+}
